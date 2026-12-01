@@ -1,0 +1,6 @@
+Ticket Drop Week 8 Capstone
+
+Live website: https://ticketixnet.netlify.app/
+GitHub repository: https://github.com/oyebanjijoseph1-max/Myticketdrop
+
+Upload the project files and folders (not this ZIP file) to the repository using GitHub Upload files.
